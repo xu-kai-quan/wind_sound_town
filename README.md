@@ -7,7 +7,8 @@
 更完整的设计哲学见 [DESIGN.md](DESIGN.md)，技术选型与效果说明见 [TECH_STACK.md](TECH_STACK.md)，第一次玩请参考 [STARTUP_GUIDE.md](STARTUP_GUIDE.md)。
 
 ---
-<img width="960" height="540" alt="image" src="https://github.com/user-attachments/assets/817b2a14-1a5f-4b2f-9f24-013281b4f725" />
+<img width="1907" height="1069" alt="image" src="https://github.com/user-attachments/assets/11fc92c3-3986-4de4-a1a4-44ab7bb1a8e2" />
+
 
 ## 目录结构
 
