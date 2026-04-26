@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+title: "AI-Town for Finance: An LLM-Driven Multi-Agent Financial Sandbox"
+message: "If you use this software in your research, please cite it as below."
+type: software
+authors:
+  - family-names: "Xu"
+    given-names: "Kaiquan"
+    alias: "xu-kai-quan"
+repository-code: "https://github.com/xu-kai-quan/wind_sound_town"
+abstract: >-
+  AI-Town for Finance (风声小镇) is an open-source multi-agent simulation
+  game where 12 NPCs powered by LLMs (Claude / MiniMax / any
+  Anthropic-API-compatible model) gossip, form opinions, and trade in a
+  sandbox stock market. The system implements a rumor propagation graph,
+  identity-aware reputation vectors, real-instrument trading
+  (spot / futures / options / quant), and a Qdrant-backed long-term
+  memory layer. Built with FastAPI + Godot 4.5.
+keywords:
+  - large language models
+  - multi-agent simulation
+  - generative agents
+  - llm agents
+  - rumor propagation
+  - financial sandbox
+  - game ai
+  - claude
+  - anthropic
+  - godot
+license: MIT
+version: "0.1.0"
+date-released: "2026-04-26"

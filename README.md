@@ -1,14 +1,22 @@
-# 风声小镇 · AI-Town
+# 风声小镇 · AI-Town for Finance
 
-> 一座由大语言模型驱动的金融小镇。NPC 之间私下传话、形成观点、做出决策；
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+[![Python 3.11+](https://img.shields.io/badge/python-3.11+-blue.svg)](https://www.python.org/)
+[![Godot 4.5](https://img.shields.io/badge/godot-4.5-478CBF.svg)](https://godotengine.org/)
+[![Tests: 92 passing](https://img.shields.io/badge/tests-92%20passing-brightgreen.svg)](backend/tests/)
+[![LLM: Claude / MiniMax](https://img.shields.io/badge/LLM-Claude%20%7C%20MiniMax-D97757.svg)](https://www.anthropic.com/)
+[![English README](https://img.shields.io/badge/README-English-lightgrey.svg)](README_EN.md)
+
+> 🎲 **AI-Town for Finance** is an open-source **multi-agent simulation game** where 12 NPCs powered by **Claude / MiniMax LLMs** gossip, form opinions, and trade in a sandbox stock market. Built with **FastAPI**, **Godot 4.5**, **SQLite**, and **Qdrant** vector memory. The player walks in, eavesdrops, plants rumors, and trades spot / futures / options — what you say spreads through town and moves prices.
+>
+> 💬 一座由大语言模型驱动的金融小镇。NPC 之间私下传话、形成观点、做出决策；
 > 玩家既是潜入者，也是市场参与者——你说的每一句话都可能在镇里被复述、被扭曲、被定价。
 > 同时也是一座教学小镇：从现货到期权、从杠杆到量化，知识藏在 NPC 闲聊与知识卡里，玩家在自己真实的虚拟仓位上学到东西。
 
-更完整的设计哲学见 [DESIGN.md](DESIGN.md)，技术选型与效果说明见 [TECH_STACK.md](TECH_STACK.md)，第一次玩请参考 [STARTUP_GUIDE.md](STARTUP_GUIDE.md)。
+更完整的设计哲学见 [DESIGN.md](DESIGN.md)，技术选型与效果说明见 [TECH_STACK.md](TECH_STACK.md)，第一次玩请参考 [STARTUP_GUIDE.md](STARTUP_GUIDE.md)。English version: [README_EN.md](README_EN.md).
 
 ---
-<img width="1907" height="1069" alt="image" src="https://github.com/user-attachments/assets/11fc92c3-3986-4de4-a1a4-44ab7bb1a8e2" />
-
+<img width="1907" height="1069" alt="风声小镇游戏截图" src="https://github.com/user-attachments/assets/11fc92c3-3986-4de4-a1a4-44ab7bb1a8e2" />
 
 ## 目录结构
 
