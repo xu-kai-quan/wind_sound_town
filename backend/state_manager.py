@@ -79,7 +79,7 @@ NPC_REGISTRY: dict[str, NPCState] = {
         name="沈宏",
         role="卖方宏观策略师",
         persona="满嘴利率、CPI、流动性、美联储。从不谈个股，只谈'风往哪吹'。爱画大类资产轮动图，开口先讲'当前周期处在哪'。语速慢、有学者腔。",
-        sprite_path="assets/characters/npc_macro.png",
+        sprite_path="assets/characters/npc_philosopher.png",
     ),
     "data_01": NPCState(
         npc_id="data_01",

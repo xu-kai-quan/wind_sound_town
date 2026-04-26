@@ -103,7 +103,7 @@ position = Vector2(180, 380)
 npc_id = "macro_01"
 display_name = "沈宏"
 role = "卖方宏观策略师"
-sprite_path = "assets/characters/npc_macro.png"
+sprite_path = "assets/characters/npc_philosopher.png"
 
 [node name="Data" parent="NPCs" unique_id=1137448329 instance=ExtResource("3_npc")]
 position = Vector2(720, 380)
