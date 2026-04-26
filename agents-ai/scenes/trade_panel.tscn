@@ -1,0 +1,50 @@
+[gd_scene load_steps=2 format=3 uid="uid://b8b8b8b8b8b91"]
+
+[ext_resource type="Script" path="res://scripts/trade_panel.gd" id="1_trade"]
+
+[node name="TradePanel" type="CanvasLayer"]
+script = ExtResource("1_trade")
+
+[node name="Bg" type="ColorRect" parent="."]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+color = Color(0.05, 0.06, 0.09, 0.92)
+
+[node name="Title" type="Label" parent="."]
+offset_left = 0.0
+offset_top = 16.0
+offset_right = 960.0
+offset_bottom = 44.0
+text = "现货交易（按 T 关闭）"
+horizontal_alignment = 1
+theme_override_font_sizes/font_size = 20
+
+[node name="LeftBox" type="VBoxContainer" parent="."]
+offset_left = 24.0
+offset_top = 60.0
+offset_right = 480.0
+offset_bottom = 360.0
+theme_override_constants/separation = 6
+
+[node name="RightBox" type="VBoxContainer" parent="."]
+offset_left = 504.0
+offset_top = 60.0
+offset_right = 936.0
+offset_bottom = 240.0
+theme_override_constants/separation = 6
+
+[node name="PortfolioBox" type="VBoxContainer" parent="."]
+offset_left = 504.0
+offset_top = 260.0
+offset_right = 936.0
+offset_bottom = 520.0
+theme_override_constants/separation = 4
+
+[node name="Status" type="Label" parent="."]
+offset_left = 24.0
+offset_top = 480.0
+offset_right = 936.0
+offset_bottom = 510.0
+text = ""
+horizontal_alignment = 1

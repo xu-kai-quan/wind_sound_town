@@ -1,0 +1,47 @@
+[gd_scene load_steps=2 format=3 uid="uid://b8b8b8b8b8b92"]
+
+[ext_resource type="Script" path="res://scripts/knowledge_panel.gd" id="1_knowledge"]
+
+[node name="KnowledgePanel" type="CanvasLayer"]
+script = ExtResource("1_knowledge")
+
+[node name="Bg" type="ColorRect" parent="."]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+color = Color(0.07, 0.06, 0.1, 0.92)
+
+[node name="Title" type="Label" parent="."]
+offset_left = 0.0
+offset_top = 16.0
+offset_right = 960.0
+offset_bottom = 44.0
+text = "知识图谱（按 K 关闭）"
+horizontal_alignment = 1
+theme_override_font_sizes/font_size = 20
+
+[node name="LeftList" type="VBoxContainer" parent="."]
+offset_left = 24.0
+offset_top = 60.0
+offset_right = 320.0
+offset_bottom = 520.0
+theme_override_constants/separation = 6
+
+[node name="RightScroll" type="ScrollContainer" parent="."]
+offset_left = 340.0
+offset_top = 60.0
+offset_right = 936.0
+offset_bottom = 520.0
+
+[node name="RightContent" type="VBoxContainer" parent="RightScroll"]
+custom_minimum_size = Vector2(580, 0)
+size_flags_horizontal = 3
+
+[node name="CardTitle" type="Label" parent="RightScroll/RightContent"]
+text = "← 选一张卡片查看正文"
+theme_override_font_sizes/font_size = 18
+
+[node name="CardBody" type="Label" parent="RightScroll/RightContent"]
+text = ""
+autowrap_mode = 2
+custom_minimum_size = Vector2(580, 0)

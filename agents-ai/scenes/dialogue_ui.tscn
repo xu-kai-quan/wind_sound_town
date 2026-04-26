@@ -1,0 +1,57 @@
+[gd_scene load_steps=3 format=3 uid="uid://b8b8b8b8b8b8c"]
+
+[ext_resource type="Script" path="res://scripts/dialogue_ui.gd" id="1_dialogue"]
+[ext_resource type="Texture2D" path="res://assets/ui/panels/panel_brown.png" id="2_panel"]
+
+[node name="DialogueUI" type="CanvasLayer"]
+layer = 50
+script = ExtResource("1_dialogue")
+
+[node name="Panel" type="NinePatchRect" parent="."]
+texture = ExtResource("2_panel")
+patch_margin_left = 16
+patch_margin_top = 16
+patch_margin_right = 16
+patch_margin_bottom = 16
+anchors_preset = 12
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 16.0
+offset_top = -200.0
+offset_right = -16.0
+offset_bottom = -16.0
+grow_horizontal = 2
+grow_vertical = 0
+
+[node name="VBox" type="VBoxContainer" parent="Panel"]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 24.0
+offset_top = 18.0
+offset_right = -24.0
+offset_bottom = -18.0
+theme_override_constants/separation = 8
+
+[node name="NameLabel" type="Label" parent="Panel/VBox"]
+text = "NPC"
+modulate = Color(1, 0.95, 0.5, 1)
+theme_override_font_sizes/font_size = 18
+
+[node name="ReplyLabel" type="Label" parent="Panel/VBox"]
+text = ""
+autowrap_mode = 2
+custom_minimum_size = Vector2(0, 80)
+theme_override_font_sizes/font_size = 14
+modulate = Color(0.95, 0.95, 0.85, 1)
+
+[node name="InputLine" type="LineEdit" parent="Panel/VBox"]
+placeholder_text = "说点什么……(Enter 发送，Esc 关闭)"
+theme_override_font_sizes/font_size = 14
+custom_minimum_size = Vector2(0, 32)
+
+[node name="StatusLabel" type="Label" parent="Panel/VBox"]
+text = ""
+theme_override_font_sizes/font_size = 12
+modulate = Color(0.7, 0.85, 1, 0.85)

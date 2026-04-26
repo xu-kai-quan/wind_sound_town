@@ -1,0 +1,95 @@
+# =============================================================================
+# 风声小镇 · 根 .gitignore
+# =============================================================================
+
+# ---- 敏感配置：绝不上传 ----------------------------------------------------
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+secrets/
+
+# ---- Python ----------------------------------------------------------------
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# 虚拟环境
+.venv/
+venv/
+env/
+ENV/
+
+# 打包 / 构建
+build/
+dist/
+*.egg-info/
+*.egg
+
+# 测试 / 覆盖率
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+.hypothesis/
+.mypy_cache/
+.ruff_cache/
+coverage.xml
+
+# Jupyter
+.ipynb_checkpoints/
+
+# ---- 运行时数据：游戏存档、日志 ---------------------------------------------
+backend/data/
+backend/logs/
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+*.log
+
+# ---- Godot -----------------------------------------------------------------
+.godot/
+.import/
+*.translation
+export.cfg
+export_presets.cfg
+
+# Godot 导出产物
+*.pck
+*.exe
+*.dmg
+*.app/
+*.x86_64
+*.x86_32
+
+# Godot 资源 import 缓存（资源本身保留，缓存元数据可重建）
+agents-ai/.godot/
+agents-ai/.import/
+
+# ---- IDE / 编辑器 ----------------------------------------------------------
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ---- 操作系统 --------------------------------------------------------------
+.DS_Store
+Thumbs.db
+ehthumbs.db
+$RECYCLE.BIN/
+
+# ---- 临时 / 备份 -----------------------------------------------------------
+*.tmp
+*.bak
+*.orig
+*.rej
+.cache/

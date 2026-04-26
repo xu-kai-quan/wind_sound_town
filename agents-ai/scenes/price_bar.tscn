@@ -1,0 +1,18 @@
+[gd_scene load_steps=2 format=3 uid="uid://b8b8b8b8b8b8f"]
+
+[ext_resource type="Script" path="res://scripts/price_bar.gd" id="1_pricebar"]
+
+[node name="PriceBar" type="CanvasLayer"]
+script = ExtResource("1_pricebar")
+
+[node name="Bg" type="ColorRect" parent="."]
+offset_right = 960.0
+offset_bottom = 40.0
+color = Color(0.06, 0.07, 0.1, 0.9)
+
+[node name="Row" type="HBoxContainer" parent="."]
+offset_left = 8.0
+offset_top = 4.0
+offset_right = 952.0
+offset_bottom = 36.0
+theme_override_constants/separation = 12

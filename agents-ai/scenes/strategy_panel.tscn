@@ -1,0 +1,50 @@
+[gd_scene load_steps=2 format=3 uid="uid://b8b8b8b8b8b95"]
+
+[ext_resource type="Script" path="res://scripts/strategy_panel.gd" id="1_strategy"]
+
+[node name="StrategyPanel" type="CanvasLayer"]
+script = ExtResource("1_strategy")
+
+[node name="Bg" type="ColorRect" parent="."]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+color = Color(0.05, 0.07, 0.06, 0.95)
+
+[node name="Title" type="Label" parent="."]
+offset_left = 0.0
+offset_top = 10.0
+offset_right = 960.0
+offset_bottom = 36.0
+text = "量化策略卡（按 S 关闭） — 配参 → 启动 → 后台自动跑"
+horizontal_alignment = 1
+theme_override_font_sizes/font_size = 18
+
+[node name="LeftBox" type="VBoxContainer" parent="."]
+offset_left = 16.0
+offset_top = 50.0
+offset_right = 460.0
+offset_bottom = 380.0
+theme_override_constants/separation = 6
+
+[node name="ConfigBox" type="VBoxContainer" parent="."]
+offset_left = 484.0
+offset_top = 50.0
+offset_right = 944.0
+offset_bottom = 380.0
+theme_override_constants/separation = 6
+
+[node name="InstancesBox" type="VBoxContainer" parent="."]
+offset_left = 16.0
+offset_top = 390.0
+offset_right = 944.0
+offset_bottom = 510.0
+theme_override_constants/separation = 4
+
+[node name="Status" type="Label" parent="."]
+offset_left = 0.0
+offset_top = 510.0
+offset_right = 960.0
+offset_bottom = 540.0
+text = ""
+horizontal_alignment = 1

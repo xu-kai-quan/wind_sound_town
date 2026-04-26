@@ -1,0 +1,133 @@
+[gd_scene format=3 uid="uid://b8b8b8b8b8b8d"]
+
+[ext_resource type="Script" uid="uid://cgwiu7uvs5du6" path="res://scripts/main.gd" id="1_main"]
+[ext_resource type="Script" path="res://scripts/scene_builder.gd" id="14_scenebuilder"]
+[ext_resource type="PackedScene" uid="uid://b8b8b8b8b8b8a" path="res://scenes/player.tscn" id="2_player"]
+[ext_resource type="PackedScene" uid="uid://b8b8b8b8b8b8b" path="res://scenes/npc.tscn" id="3_npc"]
+[ext_resource type="PackedScene" uid="uid://b8b8b8b8b8b8c" path="res://scenes/dialogue_ui.tscn" id="4_dialogue"]
+[ext_resource type="PackedScene" uid="uid://b8b8b8b8b8b8e" path="res://scenes/identity_pick.tscn" id="5_identity"]
+[ext_resource type="PackedScene" uid="uid://b8b8b8b8b8b8f" path="res://scenes/price_bar.tscn" id="6_pricebar"]
+[ext_resource type="PackedScene" uid="uid://b8b8b8b8b8ca1" path="res://scenes/trade_panel.tscn" id="7_trade"]
+[ext_resource type="PackedScene" uid="uid://b8b8b8b8b8ca2" path="res://scenes/knowledge_panel.tscn" id="8_knowledge"]
+[ext_resource type="PackedScene" uid="uid://b8b8b8b8b8ca3" path="res://scenes/futures_panel.tscn" id="9_futures"]
+[ext_resource type="PackedScene" uid="uid://b8b8b8b8b8ca4" path="res://scenes/options_panel.tscn" id="10_options"]
+[ext_resource type="PackedScene" uid="uid://b8b8b8b8b8ca5" path="res://scenes/strategy_panel.tscn" id="11_strategy"]
+[ext_resource type="PackedScene" uid="uid://b8b8b8b8b8ca6" path="res://scenes/gazette_panel.tscn" id="12_gazette"]
+[ext_resource type="PackedScene" uid="uid://b8b8b8b8b8ca7" path="res://scenes/review_panel.tscn" id="13_review"]
+
+[node name="Main" type="Node2D" unique_id=1659170602]
+script = ExtResource("1_main")
+
+[node name="SceneBuilder" type="Node2D" parent="."]
+z_index = -10
+script = ExtResource("14_scenebuilder")
+
+[node name="Player" parent="." unique_id=1213263434 instance=ExtResource("2_player")]
+position = Vector2(160, 280)
+z_index = 10
+
+[node name="NPCs" type="Node2D" parent="." unique_id=343504105]
+z_index = 10
+
+[node name="Mentor" parent="NPCs" unique_id=98287679 instance=ExtResource("3_npc")]
+position = Vector2(480, 80)
+display_name = "陈守拙"
+role = "退休券商研究所所长"
+sprite_path = "assets/characters/npc_mentor.png"
+
+[node name="Intern" parent="NPCs" unique_id=1636506327 instance=ExtResource("3_npc")]
+position = Vector2(720, 100)
+npc_id = "intern_01"
+display_name = "小周"
+role = "实习生"
+sprite_path = "assets/characters/npc_intern.png"
+
+[node name="Barista" parent="NPCs" unique_id=2088792551 instance=ExtResource("3_npc")]
+position = Vector2(560, 460)
+npc_id = "barista_01"
+display_name = "阿May"
+role = "茶水间咖啡师"
+sprite_path = "assets/characters/npc_barista.png"
+
+[node name="Philosopher" parent="NPCs" unique_id=1616207681 instance=ExtResource("3_npc")]
+position = Vector2(840, 460)
+npc_id = "philosopher_01"
+display_name = "苏明远"
+role = "哲学研究员"
+sprite_path = "assets/characters/npc_philosopher.png"
+
+[node name="Therapist" parent="NPCs" unique_id=343829743 instance=ExtResource("3_npc")]
+position = Vector2(280, 460)
+npc_id = "therapist_01"
+display_name = "陈心怡"
+role = "心理咨询师"
+sprite_path = "assets/characters/npc_therapist.png"
+
+[node name="Quant" parent="NPCs" unique_id=195985033 instance=ExtResource("3_npc")]
+position = Vector2(380, 80)
+npc_id = "quant_01"
+display_name = "老K"
+role = "量化交易员"
+sprite_path = "assets/characters/npc_quant.png"
+
+[node name="Analyst" parent="NPCs" unique_id=491253464 instance=ExtResource("3_npc")]
+position = Vector2(180, 200)
+npc_id = "analyst_01"
+display_name = "周维特"
+role = "买方研究员"
+sprite_path = "assets/characters/npc_analyst.png"
+
+[node name="Risk" parent="NPCs" unique_id=1772045132 instance=ExtResource("3_npc")]
+position = Vector2(620, 280)
+npc_id = "risk_01"
+display_name = "韩稳"
+role = "风控合规总监"
+sprite_path = "assets/characters/npc_risk.png"
+
+[node name="DeFi" parent="NPCs" unique_id=966458810 instance=ExtResource("3_npc")]
+position = Vector2(880, 240)
+npc_id = "defi_01"
+display_name = "Vita"
+role = "DeFi 原生研究员"
+sprite_path = "assets/characters/npc_defi.png"
+
+[node name="Tech" parent="NPCs" unique_id=282648669 instance=ExtResource("3_npc")]
+position = Vector2(420, 280)
+npc_id = "tech_01"
+display_name = "阿炳"
+role = "图表交易员"
+sprite_path = "assets/characters/npc_tech.png"
+
+[node name="Macro" parent="NPCs" unique_id=1292333204 instance=ExtResource("3_npc")]
+position = Vector2(180, 380)
+npc_id = "macro_01"
+display_name = "沈宏"
+role = "卖方宏观策略师"
+sprite_path = "assets/characters/npc_macro.png"
+
+[node name="Data" parent="NPCs" unique_id=1137448329 instance=ExtResource("3_npc")]
+position = Vector2(720, 380)
+npc_id = "data_01"
+display_name = "林筱"
+role = "量化研究员"
+sprite_path = "assets/characters/npc_data.png"
+
+[node name="DialogueUI" parent="." unique_id=1565687657 instance=ExtResource("4_dialogue")]
+
+[node name="PriceBar" parent="." unique_id=547464089 instance=ExtResource("6_pricebar")]
+
+[node name="TradePanel" parent="." unique_id=1929542626 instance=ExtResource("7_trade")]
+
+[node name="KnowledgePanel" parent="." unique_id=1632724772 instance=ExtResource("8_knowledge")]
+
+[node name="FuturesPanel" parent="." unique_id=760217009 instance=ExtResource("9_futures")]
+
+[node name="OptionsPanel" parent="." unique_id=2051720322 instance=ExtResource("10_options")]
+
+[node name="StrategyPanel" parent="." unique_id=1075353549 instance=ExtResource("11_strategy")]
+
+[node name="GazettePanel" parent="." unique_id=1289307069 instance=ExtResource("12_gazette")]
+
+[node name="ReviewPanel" parent="." unique_id=440005357 instance=ExtResource("13_review")]
+
+[node name="IdentityPick" parent="." unique_id=1379661167 instance=ExtResource("5_identity")]

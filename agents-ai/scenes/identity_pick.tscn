@@ -1,0 +1,37 @@
+[gd_scene load_steps=2 format=3 uid="uid://b8b8b8b8b8b8e"]
+
+[ext_resource type="Script" path="res://scripts/identity_pick.gd" id="1_identity"]
+
+[node name="IdentityPick" type="CanvasLayer"]
+script = ExtResource("1_identity")
+
+[node name="Bg" type="ColorRect" parent="."]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+color = Color(0.08, 0.09, 0.13, 0.95)
+
+[node name="Title" type="Label" parent="."]
+offset_left = 0.0
+offset_top = 24.0
+offset_right = 960.0
+offset_bottom = 56.0
+text = "选择你的伪装身份（一旦确认，永不可改）"
+horizontal_alignment = 1
+theme_override_font_sizes/font_size = 22
+
+[node name="CardsRow" type="HBoxContainer" parent="."]
+offset_left = 24.0
+offset_top = 80.0
+offset_right = 936.0
+offset_bottom = 460.0
+custom_minimum_size = Vector2(912, 380)
+theme_override_constants/separation = 16
+
+[node name="Hint" type="Label" parent="."]
+offset_left = 0.0
+offset_top = 480.0
+offset_right = 960.0
+offset_bottom = 510.0
+text = "点击卡片选择 → 再点底部「确认」按钮"
+horizontal_alignment = 1
